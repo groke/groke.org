@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A little about Kevin Groke, his work at SciTools, and life in Southern Utah.">
+  <meta name="theme-color" content="#f9f6ef">
+  <title>Kevin Groke</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, sans-serif;
+      color: #2a2b25;
+      background: #f9f6ef;
+      --accent: #97462f;
+      --muted: #53544a;
+      --rule: #d7c9ba;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 0 clamp(1.5rem, 7vw, 5rem);
+      border-top: 5px solid var(--accent);
+      line-height: 1.65;
+    }
+
+    main {
+      max-width: 46rem;
+      margin: 0 auto;
+      padding: clamp(3rem, 10vw, 7rem) 0 4rem;
+    }
+
+    header { padding-bottom: clamp(1.8rem, 5vw, 3.2rem); }
+
+    h1 {
+      margin: 0;
+      font-family: Georgia, serif;
+      font-size: clamp(2.8rem, 8vw, 5.4rem);
+      font-weight: 400;
+      line-height: 1.04;
+      letter-spacing: -.055em;
+      text-wrap: balance;
+    }
+
+    .location {
+      margin: .7rem 0 0;
+      color: var(--accent);
+      font-weight: 650;
+    }
+
+    section {
+      display: grid;
+      grid-template-columns: 7rem minmax(0, 1fr);
+      gap: .35rem 1.5rem;
+      border-top: 1px solid var(--rule);
+      padding: 1.25rem 0;
+    }
+
+    h2 {
+      margin: 0;
+      color: var(--accent);
+      font-size: 1rem;
+      line-height: inherit;
+      font-weight: 650;
+    }
+
+    section p {
+      max-width: 56ch;
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.0625rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--rule);
+      padding-top: 1.25rem;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .4rem 1.25rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: .18em;
+      text-decoration-thickness: .075em;
+    }
+
+    a:hover { text-decoration-thickness: .13em; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+    @media (max-width: 34rem) {
+      section { grid-template-columns: 1fr; }
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color-scheme: dark;
+        color: #f7ede1;
+        background: #25231e;
+        --accent: #f0ab8f;
+        --muted: #dfd4c7;
+        --rule: #565047;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Hi, I’m Kevin Groke.</h1>
+      <p class="location">Southern Utah</p>
+    </header>
+
+    <section aria-labelledby="work">
+      <h2 id="work">Work</h2>
+      <p>I help run SciTools, where we build Understand and OnBoard to help developers make sense of large codebases. I spend my time deciding what to build, writing code, and figuring out where AI makes the tools more useful.</p>
+    </section>
+
+    <section aria-labelledby="life">
+      <h2 id="life">Life</h2>
+      <p>I like getting out with my family, whether it’s a day trip close to home or a bigger trip I’ve probably spent too much time planning.</p>
+    </section>
+
+    <section aria-labelledby="fun">
+      <h2 id="fun">For fun</h2>
+      <p>I put some of my smaller side projects on <a href="https://dragonmistforge.com/">dragonmistforge.com</a>. I’m also usually in the middle of a sci-fi audiobook or a Dungeons &amp; Dragons campaign. And if I’m playing a video game, there’s a decent chance I’m back in Skyrim.</p>
+    </section>
+
+    <footer>
+      <ul class="links">
+        <li><a href="https://scitools.com/">SciTools</a></li>
+        <li><a href="https://www.linkedin.com/in/kgroke/">LinkedIn</a></li>
+      </ul>
+    </footer>
+  </main>
+</body>
+</html>
